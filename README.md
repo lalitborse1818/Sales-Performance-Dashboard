@@ -1,3 +1,5 @@
+![Power BI](https://img.shields.io/badge/Tool-Power%20BI-yellow)
+![SQL](https://img.shields.io/badge/Database-SQL-blue)
 # PowerBi_Sales_Analysis
 
 ![Project Screenshot](dashboard.png)
